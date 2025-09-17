@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DB_Fashion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>DB_Fashion</h1>
+
+<form id="pedidoForm">
+    <input type="text" name="nombre" placeholder="Nombre" required>
+    <input type="text" name="direccion" placeholder="Dirección" required>
+    <textarea name="productos" placeholder="Productos" required></textarea>
+    <input type="number" name="total" placeholder="Total" required>
+    <button type="submit">Enviar Pedido</button>
+    <button type="button" id="limpiar">Nuevo Pedido</button>
+</form>
+
+<div id="mensaje"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

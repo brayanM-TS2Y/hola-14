@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #f2f2f2; padding: 20px; }
+h1 { text-align: center; color: #333; }
+form { background: #fff; padding: 20px; border-radius: 10px; max-width: 400px; margin: auto; }
+input, textarea { width: 100%; padding: 10px; margin-bottom: 10px; border-radius: 5px; border: 1px solid #ccc; }
+button { padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; margin-right: 5px; }
+button[type="submit"] { background: #28a745; color: #fff; }
+button#limpiar { background: #dc3545; color: #fff; }
+#mensaje { text-align: center; margin-top: 20px; color: green; }
